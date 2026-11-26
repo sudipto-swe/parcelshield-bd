@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-surface: #f8fafc;
+  --bg-card: #ffffff;
+  --text-primary: #0f172a;
+  --text-muted: #64748b;
+  --border-subtle: #e2e8f0;
+  --brand-indigo: #4f46e5;
+}
+
+.dark {
+  --bg-surface: #0b1120;
+  --bg-card: #111827;
+  --text-primary: #f8fafc;
+  --text-muted: #94a3b8;
+  --border-subtle: #1e293b;
+  --brand-indigo: #6366f1;
+}
+
+body {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .thermal-label {
+    width: 100mm;
+    height: 150mm;
+    padding: 6mm;
+    border: 1px solid #000;
+    page-break-after: always;
+  }
+}

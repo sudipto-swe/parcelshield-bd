@@ -1,0 +1,37 @@
+{
+  "name": "parcelshield-bd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered Multi-Tenant F-Commerce Order Operations, COD Fraud Intelligence & Multi-Courier Orchestration SaaS",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "@types/node": "22.13.1"
+    }
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,cjs,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,mjs,cjs,json,md}\"",
+    "test": "turbo run test",
+    "test:e2e": "pnpm --filter @parcelshield/web test:e2e",
+    "seed": "pnpm --filter @parcelshield/api seed",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "eslint": "^9.18.0",
+    "eslint-config-prettier": "^10.0.1",
+    "prettier": "^3.4.2",
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.22.0"
+  }
+}
